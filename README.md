@@ -1,7 +1,11 @@
 <div align="center">
 
 <a href="https://ynubo.github.io/">
-  <img src="https://raw.githubusercontent.com/ynubo/ynubo/main/assets/banner.png" alt="ynubo — агент · чат-менеджер" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/main/assets/banner.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/main/assets/banner-light.png">
+    <img src="https://raw.githubusercontent.com/ynubo/ynubo/main/assets/banner.png" alt="ynubo — агент · чат-менеджер" width="100%">
+  </picture>
 </a>
 
 **Агент в боте Айрис | Чат-менеджер** · `@airis_cm_bot` · `#агент3`
