@@ -34,6 +34,8 @@
 
 <p>
   <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 620px)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats-mobile.svg">
+    <source media="(prefers-color-scheme: light) and (max-width: 620px)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats-light.svg">
     <img src="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats.svg" alt="статистика: репозитории, звёзды, время, аптайм сайта" width="100%">
