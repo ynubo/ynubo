@@ -1,36 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ynubo — агент, чат-менеджер">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="ynubo — агент, чат-менеджер">
   <title>ynubo — агент, чат-менеджер</title>
-  <rect width="1200" height="320" fill="#f3eee4"/>
-  <g stroke="#15130f" stroke-opacity=".07">
-    <path d="M0 80h1200M0 160h1200M0 240h1200"/>
-    <path d="M80 0v320M160 0v320M240 0v320M320 0v320M400 0v320M480 0v320M560 0v320M640 0v320M720 0v320M800 0v320M880 0v320M960 0v320M1040 0v320M1120 0v320"/>
-  </g>
-  <circle cx="1050" cy="30" r="270" fill="none" stroke="#e14b10" stroke-opacity=".20" stroke-width="1.5"/>
-  <circle cx="1050" cy="30" r="205" fill="none" stroke="#e14b10" stroke-opacity=".11"/>
-  <text x="62" y="64" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" letter-spacing="4.5" fill="#e14b10">AGENT / CHAT-MANAGER</text>
-  <text x="56" y="178" font-family="Arial,Helvetica,sans-serif" font-size="112" font-weight="700" letter-spacing="-5" fill="#15130f">ynubo<tspan fill="#e14b10">.</tspan></text>
-  <text x="63" y="242" font-family="Arial,Helvetica,sans-serif" font-size="28" fill="#6c665c">Айрис | Чат-менеджер</text>
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="17">
-    <rect x="63" y="260" width="214" height="40" rx="20" fill="#fffdf9" stroke="#ded5c6"/>
-    <text x="170" y="286" fill="#15130f" text-anchor="middle">@airis_cm_bot</text>
-    <rect x="291" y="260" width="124" height="40" rx="20" fill="#fbe7dc" stroke="#e14b10" stroke-opacity=".55"/>
-    <text x="353" y="286" fill="#e14b10" text-anchor="middle">#агент3</text>
-  </g>
-  <g>
-    <rect x="740" y="54" width="400" height="212" rx="14" fill="#fffdf9" stroke="#ded5c6"/>
-    <path d="M740 96h400" stroke="#ded5c6"/>
-    <circle cx="764" cy="75" r="5" fill="#ff5f57"/>
-    <circle cx="782" cy="75" r="5" fill="#febc2e"/>
-    <circle cx="800" cy="75" r="5" fill="#28c840"/>
-    <text x="1116" y="80" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" fill="#b3aa9b" text-anchor="end">whoami</text>
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20">
-      <text x="766" y="136" fill="#8b8478" font-size="15">role</text>
-      <text x="836" y="136" fill="#15130f">agent · chat-manager</text>
-      <text x="766" y="180" fill="#8b8478" font-size="15">bot</text>
-      <text x="836" y="180" fill="#e14b10">@airis_cm_bot</text>
-      <text x="766" y="224" fill="#8b8478" font-size="15">tag</text>
-      <text x="836" y="224" fill="#e14b10">#агент3</text>
-    </g>
-    <text x="766" y="252" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" fill="#1e9e52">● online</text>
-  </g>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#15130f" fill-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="#f3eee4"/>
+  <rect width="1200" height="300" fill="url(#dots)"/>
+  <text x="64" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" letter-spacing="5" fill="#6c665c">АГЕНТ / ЧАТ-МЕНЕДЖЕР</text>
+  <text x="58" y="200" font-family="Arial,Helvetica,sans-serif" font-size="148" font-weight="700" letter-spacing="-8" fill="#15130f">ynubo<tspan fill="#e14b10">.</tspan></text>
+  <text x="64" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="20" fill="#6c665c">@airis_cm_bot · #агент3</text>
+  <text x="1136" y="262" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13" fill="#989082" text-anchor="end">ynubo.github.io</text>
 </svg>

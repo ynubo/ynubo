@@ -1,0 +1,4 @@
+# генерируется Actions в ветку stats
+assets/stats.svg
+assets/stats-light.svg
+data/uptime.json

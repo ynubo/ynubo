@@ -1,0 +1,49 @@
+name: stats
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/stats.mjs
+      - .github/workflows/stats.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: взять историю проверок
+        run: |
+          mkdir -p data
+          git fetch --depth=1 origin stats || true
+          git show origin/stats:data/uptime.json > data/uptime.json 2>/dev/null || true
+
+      - name: собрать карточку
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: обновить ветку stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan stats-next
+          git rm -r --cached . >/dev/null
+          git add -f assets/stats.svg assets/stats-light.svg data/uptime.json
+          git commit -m "stats: $(date -u +'%Y-%m-%d %H:%M')"
+          git push -f origin stats-next:stats
