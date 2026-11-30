@@ -13,30 +13,52 @@
     "stack",
     "projects",
     "stats",
-    "streak",
     "wave",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "streak"
+  ],
   "hero": {
     "greeting": "привет, я",
-    "name": "айрис",
-    "subtitle": "Агент в боте «Айрис | Чат-менеджер».\nПишу на Rust, держу порядок в чатах.",
+    "name": "ynubo",
+    "subtitle": "Пишу на Rust и делаю Telegram-ботов.\nИногда — сайты и шрифты.",
     "typing": true,
     "avatarShape": "soft",
     "chips": [
-      { "icon": "brand:rust", "label": "Rust" },
-      { "icon": "brand:git", "label": "Git" },
-      { "icon": "brand:linux", "label": "Linux" }
+      {
+        "icon": "brand:rust",
+        "label": "Rust"
+      },
+      {
+        "icon": "brand:telegram",
+        "label": "Telegram"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "Linux"
+      }
     ]
   },
   "about": {
     "title": "обо мне",
     "items": [
-      { "icon": "person", "label": "агент в боте @airis_cm_bot · #агент3" },
-      { "icon": "code", "label": "Пишу на Rust, вожусь с Telegram-ботами" },
-      { "icon": "palette", "label": "Сайт, вёрстка и монохром" },
-      { "icon": "terminal", "label": "ISTP-T" }
+      {
+        "icon": "person",
+        "label": "ISTP-T"
+      },
+      {
+        "icon": "code",
+        "label": "Пишу на Rust, вожусь с Telegram-ботами"
+      },
+      {
+        "icon": "palette",
+        "label": "Сайт, вёрстка и монохром"
+      },
+      {
+        "icon": "brand:telegram",
+        "label": "Айрис · @airis_cm_bot · #агент3"
+      }
     ]
   },
   "stack": {
@@ -45,24 +67,46 @@
       {
         "title": "основное",
         "items": [
-          { "icon": "brand:rust", "label": "Rust" },
-          { "icon": "brand:telegram", "label": "teloxide" },
-          { "icon": "brand:git", "label": "Git" }
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:telegram",
+            "label": "teloxide"
+          },
+          {
+            "icon": "brand:telegram",
+            "label": "Bot API"
+          }
         ]
       },
       {
         "title": "ещё",
         "items": [
-          { "icon": "brand:linux", "label": "Linux" },
-          { "icon": "brand:githubactions", "label": "GitHub Actions" },
-          { "icon": "language", "label": "Сайт" }
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "language",
+            "label": "Сайт"
+          }
         ]
       }
     ]
   },
   "projects": {
     "source": "manual",
-    "repos": ["Luma", "ynubo_font", "ynubo.github.io"],
+    "repos": [
+      "Luma",
+      "ynubo_font",
+      "ynubo.github.io"
+    ],
     "overrides": {
       "Luma": {
         "text": "Бот на Rust: удаляет сообщения по команде -смс или !дел.",
@@ -73,7 +117,7 @@
         "icon": "edit"
       },
       "ynubo.github.io": {
-        "text": "Сайт: тёмная и светлая темы, реакции без сторонних сервисов.",
+        "text": "Сайт: тёмная и светлая темы, Discord-статус и реакции без сторонних сервисов.",
         "icon": "language"
       }
     },
@@ -91,18 +135,24 @@
     "languages": "языки в моих репозиториях",
     "showLanguages": false
   },
-  "streak": {
-    "title": "серия",
-    "current": "текущая серия",
-    "longest": "рекорд за год",
-    "days": "дн."
-  },
   "socials": {
     "items": [
-      { "icon": "brand:telegram", "url": "https://t.me/zxcuss" },
-      { "icon": "brand:github", "url": "https://github.com/ynubo" },
-      { "icon": "brand:twitch", "url": "https://twitch.tv/ynuboq" },
-      { "icon": "brand:instagram", "url": "https://instagram.com/ynu.bo" }
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/zxcuss"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/ynubo"
+      },
+      {
+        "icon": "brand:twitch",
+        "url": "https://twitch.tv/ynuboq"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/ynu.bo"
+      }
     ],
     "variant": "icon",
     "fill": "tonal",
@@ -111,10 +161,19 @@
   },
   "buttons": {
     "items": [
-      { "icon": "language", "label": "сайт", "url": "https://ynubo.github.io/", "style": "filled" },
-      { "icon": "book_2", "label": "все репозитории", "url": "https://github.com/ynubo?tab=repositories", "style": "tonal" }
+      {
+        "icon": "language",
+        "label": "сайт",
+        "url": "https://ynubo.github.io/",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "все репозитории",
+        "url": "https://github.com/ynubo?tab=repositories",
+        "style": "tonal"
+      }
     ],
     "card": false
   }
 }
-
