@@ -30,6 +30,7 @@
 ## проекты
 
 - **[Luma](https://github.com/ynubo/Luma)** — бот на Rust, удаляет сообщения по команде `-смс` или `!дел`.
+- **[YnuboCustom](https://github.com/ynubo/ynubo_font)** — шрифт на базе Iosevka: 8 начертаний, `.ttf`.
 - **[сайт](https://ynubo.github.io/)** — тёмная и светлая темы, реакции без сторонних сервисов.
 
 <p>

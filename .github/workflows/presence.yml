@@ -1,0 +1,49 @@
+name: presence
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/presence.mjs
+      - .github/workflows/presence.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: presence
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: взять прошлый статус
+        run: |
+          mkdir -p data
+          git fetch --depth=1 origin presence || true
+          git show origin/presence:data/discord.json > data/discord.json 2>/dev/null || true
+
+      - name: проверить lanyard
+        run: node scripts/presence.mjs
+        env:
+          DISCORD_ID: "1126900855925383169"
+
+      - name: обновить ветку presence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan presence-next
+          git rm -r --cached . >/dev/null
+          git add -f data/discord.json
+          git commit -m "presence: $(date -u +'%Y-%m-%d %H:%M')"
+          git push -f origin presence-next:presence
