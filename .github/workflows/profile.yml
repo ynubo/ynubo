@@ -8,6 +8,8 @@ on:
     paths:
       - profile.json
       - .profile/icons.json
+      - .github/workflows/profile.yml
+      - scripts/light-stats.mjs
 
 permissions:
   contents: write
@@ -23,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: metawka/expressive-profile@v1
         with:
-          token: ${{ secrets.PROFILE_TOKEN || github.token }}
+          token: ${{ github.token }}
       - name: Light stats
         shell: bash
         run: node scripts/light-stats.mjs
