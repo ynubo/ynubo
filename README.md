@@ -22,7 +22,7 @@
 
 | | |
 | :--- | :--- |
-| telegram | [@ynubo](https://t.me/ynubo) |
+| telegram | [@zxcuss](https://t.me/zxcuss) |
 | github | [@ynubo](https://github.com/ynubo) |
 | twitch | [ynuboq](https://twitch.tv/ynuboq) |
 | instagram | [ynu.bo](https://instagram.com/ynu.bo) |
@@ -45,6 +45,6 @@
 
 ---
 
-`ISTP-T` · [написать](https://t.me/ynubo) · [канал](https://t.me/ynuboq)
+`ISTP-T` · [написать](https://t.me/zxcuss) · [канал](https://t.me/ynuboq)
 
 <sub>Пишу, когда тихо.</sub>
