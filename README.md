@@ -1,50 +1,25 @@
-<p align="center">
-  <a href="https://ynubo.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/main/assets/banner.png">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/main/assets/banner-light.png">
-      <img src="https://raw.githubusercontent.com/ynubo/ynubo/main/assets/banner.png" alt="ynubo — агент · чат-менеджер" width="100%">
-    </picture>
-  </a>
-</p>
+<div align="center">
 
-Агент в боте **Айрис | Чат-менеджер**. Пишу на Rust, держу порядок в чатах.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="привет, я айрис"></picture>
 
-## стек
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="34.761%" alt=""></picture><a href="https://t.me/zxcuss"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="7.619%" alt="telegram"></picture></a><a href="https://github.com/ynubo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="7.619%" alt="github"></picture></a><a href="https://twitch.tv/ynuboq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="7.619%" alt="twitch"></picture></a><a href="https://instagram.com/ynu.bo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="7.619%" alt="instagram"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="34.761%" alt=""></picture>
 
-| стек | чем | уровень |
-| :--- | :--- | :--- |
-| **Rust** `1.100` | боты, CLI | `▰▱▱▱▱` |
-| **teloxide** `0.13` | Telegram | `▱▱▱▱▱` |
-| **Git** `2.56` | версии, деплой | `▰▰▰▱▱` |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="обо мне"></picture>
 
-## где меня найти
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="стек"></picture>
 
-| | |
-| :--- | :--- |
-| telegram | [@zxcuss](https://t.me/zxcuss) |
-| github | [@ynubo](https://github.com/ynubo) |
-| twitch | [ynuboq](https://twitch.tv/ynuboq) |
-| instagram | [ynu.bo](https://instagram.com/ynu.bo) |
+<a href="https://github.com/ynubo/Luma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-luma-dark.svg"><img src="assets/project-luma-light.svg" width="49%" alt="Luma"></picture></a>&nbsp;<a href="https://github.com/ynubo/ynubo_font"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ynubo-font-dark.svg"><img src="assets/project-ynubo-font-light.svg" width="49%" alt="ynubo_font"></picture></a>
 
-## проекты
+<a href="https://github.com/ynubo/ynubo.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ynubo-github-io-dark.svg"><img src="assets/project-ynubo-github-io-light.svg" width="49%" alt="ynubo.github.io"></picture></a>
 
-- **[Luma](https://github.com/ynubo/Luma)** — бот на Rust, удаляет сообщения по команде `-смс` или `!дел`.
-- **[YnuboCustom](https://github.com/ynubo/ynubo_font)** — шрифт на базе Iosevka: 8 начертаний, `.ttf`.
-- **[сайт](https://ynubo.github.io/)** — тёмная и светлая темы, реакции без сторонних сервисов.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="активность на GitHub"></picture>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark) and (max-width: 620px)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats-mobile.svg">
-    <source media="(prefers-color-scheme: light) and (max-width: 620px)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats-light.svg">
-    <img src="https://raw.githubusercontent.com/ynubo/ynubo/stats/assets/stats.svg" alt="статистика: репозитории, звёзды, время, аптайм сайта" width="100%">
-  </picture>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="серия"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-`ISTP-T` · [написать](https://t.me/zxcuss) · [канал](https://t.me/ynuboq)
+<a href="https://ynubo.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="сайт"></picture></a>&nbsp;&nbsp;<a href="https://github.com/ynubo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="все репозитории"></picture></a>
 
-<sub>Пишу, когда тихо.</sub>
+<a href="https://metawka.github.io/expressive-profile/?from=ynubo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>
