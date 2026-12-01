@@ -1,25 +1,21 @@
 {
- "key": "8c5eef99",
+ "key": "63ec52f2",
  "stars": 4,
- "contributions": 155,
+ "contributions": 156,
  "repos": 4,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   39273
-  ],
-  [
-   "CSS",
-   26882
+   39339
   ],
   [
    "JavaScript",
-   25639
+   35390
   ],
   [
-   "Python",
-   2096
+   "CSS",
+   28215
   ],
   [
    "Rust",
@@ -110,9 +106,13 @@
    {
     "c": 30,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -120,8 +120,8 @@
   ]
  ],
  "streak": {
-  "current": 5,
-  "longest": 5
+  "current": 6,
+  "longest": 6
  },
  "pins": [
   {
