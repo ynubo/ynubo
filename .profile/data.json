@@ -1,5 +1,5 @@
 {
- "key": "63ec52f2",
+ "key": "cd69b304",
  "stars": 4,
  "contributions": 156,
  "repos": 4,
@@ -111,9 +111,13 @@
    {
     "c": 1,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -131,6 +135,15 @@
    "fork": false,
    "stars": 1,
    "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "ynubo_font",
+   "url": "https://github.com/ynubo/ynubo_font",
+   "text": "YnuboCustom — семейство шрифтов (.ttf) на 8 начертаний: базовые и расширенные (Extended).",
+   "fork": false,
+   "stars": 1,
+   "language": null,
    "topics": []
   }
  ],
