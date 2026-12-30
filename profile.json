@@ -22,7 +22,7 @@
   "hero": {
     "greeting": "привет, я",
     "name": "ynubo",
-    "subtitle": "Пишу на Rust и делаю Telegram-ботов.\nИногда — сайты и шрифты.",
+    "subtitle": "Пишу на Rust.\nИногда — сайты и шрифты.",
     "typing": true,
     "avatarShape": "soft",
     "chips": [
@@ -49,7 +49,7 @@
       },
       {
         "icon": "code",
-        "label": "Пишу на Rust, вожусь с Telegram-ботами"
+        "label": "Пишу на Rust"
       },
       {
         "icon": "palette",
@@ -70,14 +70,6 @@
           {
             "icon": "brand:rust",
             "label": "Rust"
-          },
-          {
-            "icon": "brand:telegram",
-            "label": "teloxide"
-          },
-          {
-            "icon": "brand:telegram",
-            "label": "Bot API"
           }
         ]
       },
@@ -103,15 +95,10 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "Luma",
       "ynubo_font",
       "ynubo.github.io"
     ],
     "overrides": {
-      "Luma": {
-        "text": "Бот на Rust: удаляет сообщения по команде -смс или !дел.",
-        "icon": "brand:rust"
-      },
       "ynubo_font": {
         "text": "Шрифт YnuboCustom на базе Iosevka: 8 начертаний, .ttf",
         "icon": "edit"
@@ -140,14 +127,6 @@
       {
         "icon": "brand:telegram",
         "url": "https://t.me/zxcuss"
-      },
-      {
-        "icon": "brand:github",
-        "url": "https://github.com/ynubo"
-      },
-      {
-        "icon": "brand:twitch",
-        "url": "https://twitch.tv/ynuboq"
       },
       {
         "icon": "brand:instagram",
