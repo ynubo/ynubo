@@ -30,7 +30,7 @@ jobs:
       - name: взять историю проверок
         run: |
           mkdir -p data
-          git fetch --depth=1 origin stats || true
+          git fetch --depth=1 origin stats:refs/remotes/origin/stats || true
           git show origin/stats:data/uptime.json > data/uptime.json 2>/dev/null || true
 
       - name: собрать карточку
@@ -43,7 +43,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan stats-next
-          git rm -r --cached . >/dev/null
+          git rm -rf --cached . >/dev/null
           git add -f assets/stats.svg assets/stats-light.svg \
             assets/stats-mobile.svg assets/stats-mobile-light.svg data/uptime.json
           git commit -m "stats: $(date -u +'%Y-%m-%d %H:%M')"
