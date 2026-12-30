@@ -22,7 +22,7 @@
   "hero": {
     "greeting": "привет, я",
     "name": "ynubo",
-    "subtitle": "Пишу на Rust.\nИногда — сайты и шрифты.",
+    "subtitle": "Пишу на Rust.\nИногда — сайты.",
     "typing": true,
     "avatarShape": "soft",
     "chips": [
@@ -95,14 +95,9 @@
   "projects": {
     "source": "manual",
     "repos": [
-      "ynubo_font",
       "ynubo.github.io"
     ],
     "overrides": {
-      "ynubo_font": {
-        "text": "Шрифт YnuboCustom на базе Iosevka: 8 начертаний, .ttf",
-        "icon": "edit"
-      },
       "ynubo.github.io": {
         "text": "Сайт: тёмная и светлая темы, Discord-статус и реакции без сторонних сервисов.",
         "icon": "language"

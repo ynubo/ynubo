@@ -2,7 +2,7 @@
  "key": "e1f163dc",
  "stars": 0,
  "contributions": 168,
- "repos": 4,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
@@ -136,15 +136,6 @@
    "stars": 0,
    "language": "HTML",
    "topics": []
-  },
-  {
-   "name": "ynubo_font",
-   "url": "https://github.com/ynubo/ynubo_font",
-   "text": "YnuboCustom — семейство шрифтов (.ttf) на 8 начертаний: базовые и расширенные (Extended).",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
   }
  ],
  "all": [
@@ -155,15 +146,6 @@
    "fork": false,
    "stars": 0,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "ynubo_font",
-   "url": "https://github.com/ynubo/ynubo_font",
-   "text": "YnuboCustom — семейство шрифтов (.ttf) на 8 начертаний: базовые и расширенные (Extended).",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
