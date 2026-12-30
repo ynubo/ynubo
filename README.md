@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="стек"></picture>
 
-<a href="https://github.com/ynubo/Luma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-luma-dark.svg"><img src="assets/project-luma-light.svg" width="49%" alt="Luma"></picture></a>&nbsp;<a href="https://github.com/ynubo/ynubo_font"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ynubo-font-dark.svg"><img src="assets/project-ynubo-font-light.svg" width="49%" alt="ynubo_font"></picture></a>
-
-<a href="https://github.com/ynubo/ynubo.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ynubo-github-io-dark.svg"><img src="assets/project-ynubo-github-io-light.svg" width="49%" alt="ynubo.github.io"></picture></a>
+<a href="https://github.com/ynubo/ynubo_font"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ynubo-font-dark.svg"><img src="assets/project-ynubo-font-light.svg" width="49%" alt="ynubo_font"></picture></a>&nbsp;<a href="https://github.com/ynubo/ynubo.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ynubo-github-io-dark.svg"><img src="assets/project-ynubo-github-io-light.svg" width="49%" alt="ynubo.github.io"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="активность на GitHub"></picture>
 

@@ -1,25 +1,25 @@
 {
- "key": "7b411c8f",
- "stars": 4,
- "contributions": 159,
+ "key": "a19793b4",
+ "stars": 0,
+ "contributions": 161,
  "repos": 4,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   40577
+   1540117
   ],
   [
    "JavaScript",
-   35390
+   92015
   ],
   [
    "CSS",
-   28417
+   62517
   ],
   [
-   "Rust",
-   845
+   "Python",
+   5054
   ]
  ],
  "days": [
@@ -109,12 +109,12 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 29,
     "today": false
    },
    {
-    "c": 0,
+    "c": 18,
     "day": 30,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 2,
   "longest": 7
  },
  "pins": [
@@ -133,7 +133,7 @@
    "url": "https://github.com/ynubo/ynubo.github.io",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "HTML",
    "topics": []
   },
@@ -142,18 +142,27 @@
    "url": "https://github.com/ynubo/ynubo_font",
    "text": "YnuboCustom — семейство шрифтов (.ttf) на 8 начертаний: базовые и расширенные (Extended).",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": null,
    "topics": []
   }
  ],
  "all": [
   {
+   "name": "rust",
+   "url": "https://github.com/ynubo/rust",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
    "name": "ynubo_font",
    "url": "https://github.com/ynubo/ynubo_font",
    "text": "YnuboCustom — семейство шрифтов (.ttf) на 8 начертаний: базовые и расширенные (Extended).",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": null,
    "topics": []
   },
@@ -162,17 +171,8 @@
    "url": "https://github.com/ynubo/ynubo",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Luma",
-   "url": "https://github.com/ynubo/Luma",
-   "text": "Простой бот на языке rust, для удаления смс по команде \"-смс\" или \"!дел\" в телеграм",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
    "topics": []
   },
   {
@@ -180,7 +180,7 @@
    "url": "https://github.com/ynubo/ynubo.github.io",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 0,
    "language": "HTML",
    "topics": []
   }
