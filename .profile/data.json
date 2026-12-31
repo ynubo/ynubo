@@ -1,21 +1,21 @@
 {
- "key": "aa3c3a3d",
+ "key": "c62cecac",
  "stars": 0,
- "contributions": 157,
+ "contributions": 165,
  "repos": 3,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   1565312
+   1804485
   ],
   [
    "JavaScript",
-   92118
+   92349
   ],
   [
    "CSS",
-   62652
+   62659
   ],
   [
    "Python",
@@ -116,15 +116,19 @@
    {
     "c": 25,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 7
  },
  "pins": [
